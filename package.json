@@ -1,0 +1,32 @@
+{
+  "name": "arabic-collation",
+  "version": "1.0.0",
+  "description": "Correct Arabic alphabetical sorting in PHP, JavaScript, SQLite and MySQL: alef forms together, harakat ignored (ICU collation + sort keys)",
+  "type": "module",
+  "main": "js/index.js",
+  "exports": "./js/index.js",
+  "files": [
+    "js/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "arabic",
+    "sort",
+    "collation",
+    "icu",
+    "sqlite",
+    "mysql",
+    "intl"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/copissblog-alt/arabic-collation.git"
+  },
+  "homepage": "https://github.com/copissblog-alt/arabic-collation#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
